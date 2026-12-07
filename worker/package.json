@@ -1,0 +1,14 @@
+{
+  "name": "furia-auth-worker",
+  "version": "7.0.0-r3",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node tests/auth.test.mjs",
+    "check": "node --check worker.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": { "wrangler": "^4.0.0" }
+}
