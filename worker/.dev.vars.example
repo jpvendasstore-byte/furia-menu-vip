@@ -1,0 +1,12 @@
+# Apenas desenvolvimento local. As credenciais de producao ficam em Secrets no Cloudflare.
+DISCORD_CLIENT_SECRET="COLOQUE_NO_CLOUDFLARE"
+AUTH_LOG_WEBHOOK_URL="COLOQUE_NO_CLOUDFLARE"
+# Opcional: habilita o botao voluntario de entrar no servidor configurado.
+DISCORD_BOT_TOKEN=""
+# Opcional para repositorio privado ou maior limite da API; permissao Contents: Read.
+GITHUB_READ_TOKEN=""
+# Obrigatorio em KEYS_HWID_MODE=repository: fine-grained token apenas para o
+# repositorio das keys, com Contents: Read and Write. Nunca distribua ao loader.
+GITHUB_WRITE_TOKEN=""
+# Opcional para o responsavel liberar uma troca de PC. Use um segredo separado com >=32 caracteres.
+ADMIN_TOKEN=""

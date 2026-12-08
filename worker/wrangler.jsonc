@@ -1,0 +1,27 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "furia-auth",
+  "main": "worker.mjs",
+  "compatibility_date": "2025-09-01",
+  "workers_dev": true,
+  "keep_vars": true,
+  "vars": {
+    "PUBLIC_BASE_URL": "https://furia-auth.joaopedroxciptv.workers.dev",
+    "DISCORD_CLIENT_ID": "1570096548958965830",
+    "DISCORD_GUILD_ID": "1431788944109867030",
+    "KEYS_GITHUB_ACCESS": "public",
+    "KEYS_HWID_MODE": "repository",
+    "KEYS_GITHUB_OWNER": "jpvendasstore-byte",
+    "KEYS_GITHUB_REPO": "furia-menu-vip",
+    "KEYS_GITHUB_PATH": "furiamenusamp.txt",
+    "KEYS_GITHUB_REF": ""
+  },
+  "durable_objects": {
+    "bindings": [
+      { "name": "FURIA_STORE", "class_name": "FuriaAuthStore" }
+    ]
+  },
+  "migrations": [
+    { "tag": "furia-auth-v4-sqlite-1", "new_sqlite_classes": ["FuriaAuthStore"] }
+  ]
+}
